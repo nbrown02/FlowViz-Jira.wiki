@@ -19,7 +19,7 @@ Quick Links:
 4. [Blockers](https://github.com/nbrown02/FlowViz-Jira/wiki/4.-Blockers)
    - [Current Blocked Items](https://github.com/nbrown02/FlowViz-Jira/wiki/4.-Blockers#current-blocked-items)
    - [Blocker Frequency](https://github.com/nbrown02/FlowViz-Jira/wiki/4.-Blockers#blocker-frequency)
-   - [Days Lose to Being Blocked](https://github.com/nbrown02/FlowViz-Jira/wiki/4.-Blockers#days-lost-to-being-blocked)
+   - [Days Lost to Being Blocked](https://github.com/nbrown02/FlowViz-Jira/wiki/4.-Blockers#days-lost-to-being-blocked)
    - [Blocked Vs. Unblocked](https://github.com/nbrown02/FlowViz-Jira/wiki/4.-Blockers#blocked-vs-unblocked)
 5. [Cycle Time](https://github.com/nbrown02/FlowViz-Jira/wiki/5.-Cycle-Time)
    - [Cycle Time Scatter Plot](https://github.com/nbrown02/FlowViz-Jira/wiki/5.-Cycle-Time#cycle-time-scatter-plot)
